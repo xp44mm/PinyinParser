@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PinyinParser.Generator/PinyinParser.Generator.fsproj" />
+  <Project Path="PinyinParser.Test/PinyinParser.Test.fsproj" Id="d1ce66cb-54ce-4b7c-99f7-0c3f9468af6b" />
+  <Project Path="PinyinParser/PinyinParser.fsproj" />
+</Solution>

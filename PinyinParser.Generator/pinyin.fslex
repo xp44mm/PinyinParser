@@ -1,0 +1,17 @@
+﻿{
+module PinyinParser.PinyinLexer
+open System
+open FSharp.Idioms
+open FSharp.Idioms.Literal
+open FSharp.LexYacc
+open FSharp.LexYacc.Bootstrap
+open FSharp.RfcJson
+}
+
+let digit = [ '0'-'9' ]
+let lowercase = [ 'a'-'z' ]
+let hanzi = [ '\u3400'-'\u4DBF' '\u4E00'-'\u9FFF' ]
+
+rule : char list -> char list =
+hanzi '[' lowercase+ digit? ']'  { buff }
+_ { buff }
